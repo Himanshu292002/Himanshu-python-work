@@ -1,0 +1,58 @@
+a=int(input("enter no."))
+if a>18:
+    print("eligible to vote")
+else:
+    print("not eligible to vote")
+
+a=int(input("enterno."))
+if a>40:
+    print("pass in exam")
+else:
+    print("fail in exam")
+
+tem =int(input("enter classifytem"))
+if classifytem<10:
+    print("cold")
+elif classifytem>25:
+    print("normal")
+else:
+    print("hot")
+
+marks=int(input("enter mark"))
+if marks>90:
+    print("A grades")
+elif marks>75:
+    print("B grades")
+elif marks>50:
+    print("C grades")
+else:
+    print("fail")
+
+dayname=input("enter no")
+if dayname=="1":
+    print("monday")
+elif dayname=="2":
+    print("tuesday")
+elif dayname=="3":
+    print("wednesday")
+elif dayname=="4":
+    print("thursday")
+elif dayname=="5":
+    print("friday")
+else:
+    print("not found")
+
+
+a=int(input("enter no"))
+if a%5==0:
+    print("divisible by 5")
+else:
+    print("not divisible by 5")
+
+
+
+
+
+
+
+

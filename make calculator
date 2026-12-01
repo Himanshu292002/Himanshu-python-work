@@ -1,0 +1,35 @@
+a=int(input("enter no."))
+b=int(input("enter no."))
+operter= input("enter operetr:")
+if operter =="+":
+    print(a+b)
+elif operter =="-":
+        print(a-b)
+elif operter =="*":
+      print(a*b)
+elif operter =="/":
+      print(a/b)
+else:
+      print("not found")
+
+
+mark=int(input("enter no."))
+if mark>85:
+    print("A gread")
+elif mark>70:
+    print("B gread")
+elif mark>60:
+    print("C gread")
+else:
+    print("fail")
+
+color=input("enetr color")
+if color=="red":
+ print("stop")
+elif color=="yellow":
+     print("be ready")
+elif color=="green":
+     print("go")
+else:
+     ("not found")
+ 
